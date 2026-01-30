@@ -1,0 +1,22 @@
+{
+  "name": "registration-system-automation",
+  "version": "1.0.0",
+  "description": "Automated tests for Registration System",
+  "main": "index.js",
+  "scripts": {
+    "test": "start /B npm run server && npx cypress run",
+    "test:open": "start /B npm run server && npx cypress open",
+    "server": "cd ../frontend && npx http-server -p 3000 -c-1"
+  },
+  "keywords": [
+    "cypress",
+    "testing",
+    "e2e"
+  ],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "cypress": "^13.6.0",
+    "http-server": "^14.1.1"
+  }
+}
